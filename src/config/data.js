@@ -18,9 +18,8 @@ export const personal = {
   ],
 };
 
-// TODO: Add your Google Drive view link here
 export const resumeConfig = {
-  viewUrl: 'https://drive.google.com/file/d/1qYqiph3WB2WMhjOrpPXiawVoWJzpPgcb/view?usp=drivesdk',
+  viewUrl: '/Yaswanth_Yadlapalli_Resume.pdf',
   downloadFile: '/Yaswanth_Yadlapalli_Resume.pdf',
   downloadFilename: 'Yaswanth_Yadlapalli_Resume.pdf',
 };
