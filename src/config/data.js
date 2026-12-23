@@ -69,7 +69,11 @@ export const skillCategories = [
     title: 'Backend',
     skills: [
       { name: 'FastAPI', icon: 'https://cdn.simpleicons.org/fastapi/009688' },
+      { name: 'Django', icon: 'https://cdn.simpleicons.org/django/092E20' },
+      { name: 'Node.js', icon: 'https://cdn.simpleicons.org/nodedotjs/339933' },
+      { name: 'Express.js', icon: 'https://cdn.simpleicons.org/express/FFFFFF' },
       { name: 'Flask', icon: 'https://cdn.simpleicons.org/flask/FFFFFF' },
+      { name: 'REST APIs', icon: null },
     ],
   },
   {
@@ -87,6 +91,8 @@ export const skillCategories = [
       { name: 'Machine Learning', icon: null },
       { name: 'Artificial Intelligence', icon: null },
       { name: 'Generative AI', icon: null },
+      { name: 'RAG', icon: null },
+      { name: 'LLMs', icon: null },
       { name: 'NLP', icon: null },
       { name: 'OOP', icon: null },
       { name: 'DBMS', icon: null },
@@ -113,7 +119,7 @@ export const experience = [
   {
     role: 'AI Intern',
     company: 'Yhills',
-    period: 'March 2024 – May 2024',
+    period: 'March 2025 – May 2025',
     type: 'Internship',
     responsibilities: [
       'Developed a Machine Learning-based Music Recommendation System.',
@@ -188,6 +194,16 @@ export const projects = [
     description: 'Developed a PHP and MySQL student portal with student registration, login, profile management, admin dashboard, student record management, document uploads and role-based access control.',
     technologies: ['PHP 8', 'MySQL', 'HTML', 'CSS', 'Bootstrap 5'],
     github: 'https://github.com/yaswanth286/student-portal',
+    live: null,
+    featured: true,
+  },
+  {
+    id: 9,
+    title: 'Student Attendance Management System',
+    description: 'Developed a full-stack student attendance management application with student and classroom management, JWT authentication, attendance tracking and dashboard reports. Integrated Django ORM for database operations and attendance percentage calculations.',
+    technologies: ['React.js', 'Django REST Framework', 'PostgreSQL', 'JWT', 'Django ORM', 'REST APIs'],
+    github: null,
+    githubNote: 'Repository link not provided',
     live: null,
     featured: true,
   },
